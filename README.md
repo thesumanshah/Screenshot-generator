@@ -1,36 +1,85 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Website Screenshot Generator
 
-## Getting Started
+A modern, responsive Website Screenshot Generator built with Next.js 14, React 18+, Tailwind CSS, and ApiFlash API.
 
-First, run the development server:
+## 🚀 Features
 
+- Modern glassmorphism UI design
+- Dark/Light mode toggle
+- Responsive design (mobile, tablet, desktop)
+- URL validation and screenshot generation
+- Download functionality for screenshots
+- Screenshot history with session storage
+- Loading states and error handling
+- Demo mode for development
+
+## 🛠 Tech Stack
+
+- **Framework:** Next.js 14 (App Router)
+- **UI Library:** React 18+ with TypeScript
+- **Styling:** Tailwind CSS + Custom Components
+- **API:** ApiFlash.com
+- **Icons:** Lucide React
+- **Theme:** next-themes
+
+## 📦 Installation
+
+1. **Clone the repository:**
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone <your-repo-url>
+cd screenshot-generator
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. **Install dependencies:**
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. **Set up environment variables:**
+```bash
+cp .env.local.example .env.local
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. **Add your ApiFlash API key to `.env.local`:**
+```env
+NEXT_PUBLIC_APIFLASH_ACCESS_KEY=your_apiflash_access_key_here
+```
 
-## Learn More
+5. **Run the development server:**
+```bash
+npm run dev
+```
 
-To learn more about Next.js, take a look at the following resources:
+6. **Open [http://localhost:3000](http://localhost:3000)**
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🔑 API Setup
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Sign up at [ApiFlash.com](https://apiflash.com/)
+2. Get your free API key (100 screenshots/month)
+3. Add the key to your `.env.local` file
 
-## Deploy on Vercel
+## 🏗 Build & Deploy
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+npm run build
+npm start
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Deploy to Vercel, Netlify, or any Node.js hosting platform.
+
+## 📁 Project Structure
+
+```
+screenshot-generator/
+├── app/                    # Next.js app directory
+├── components/            # React components
+│   ├── ui/               # shadcn/ui components
+│   └── *.tsx             # Main components
+├── lib/                  # Utilities and API
+├── public/               # Static assets
+└── *.config.js          # Configuration files
+```
+
+## 📄 License
+
+MIT License - see LICENSE file for details.
