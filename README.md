@@ -26,7 +26,7 @@ A modern, responsive Website Screenshot Generator built with Next.js 14, React 1
 
 1. **Clone the repository:**
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/thesumanshah/Screenshot-generator.git
 cd screenshot-generator
 ```
 
